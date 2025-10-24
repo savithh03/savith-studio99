@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+:root{
+  --bg: #07070b;
+  --muted: #9aa0ab;
+}
+
+/* base */
+html, body, #__next {
+  height: 100%;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-color: var(--bg);
+}
+
+/* subtle glass card used across site */
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* optional small global utilities */
+.section-max {
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* transition for theme swap (tailwind will handle classes) */
+.theme-transition {
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
